@@ -32,4 +32,5 @@ This project analyzes IPL ball-by-ball match data to uncover strategic insights 
 > IPL matches are often decided during the quiet middle overs rather than the explosive powerplay or death overs.
 
 ## Author
-[Your Name]
+Sharanya Sarkar
+
